@@ -120,7 +120,7 @@ My responsibilities included:
 - Cybersecurity
 - Software testing and QA
 - AI agents and CLI workflows
-- Open-source project testing and contribution
+- Open-Source project testing and contribution
 
 ---
 
